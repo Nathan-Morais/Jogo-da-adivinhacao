@@ -1,0 +1,16 @@
+h1{
+    text-align: center;
+    font-family: "Comic Sans MS";
+    margin-top: 20%;
+}
+
+p{
+    text-align: center;
+    font-family: "Comic Sans MS"
+}
+button{
+    display: block; 
+    width: 50%; 
+    margin: 0 auto;
+    border-radius: 20px;
+}
